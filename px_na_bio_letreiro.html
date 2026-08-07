@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PX na bio - Letreiro</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: transparent;
+  }
+
+  .marquee {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+
+  .track {
+    display: inline-flex;
+    flex-shrink: 0;
+    animation: scroll 12s linear infinite;
+  }
+
+  .text {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 900;
+    font-size: clamp(48px, 8vw, 120px);
+    line-height: 1;
+    color: #ff9800;
+    text-transform: none;
+    padding-right: 8vw;
+    text-shadow: 0 2px 3px rgba(0,0,0,.35);
+  }
+
+  @keyframes scroll {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+  }
+</style>
+</head>
+<body>
+  <div class="marquee">
+    <div class="track">
+      <span class="text">Px na bio&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+      <span class="text">Px na bio&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+      <span class="text">Px na bio&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+      <span class="text">Px na bio&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+    </div>
+  </div>
+</body>
+</html>
